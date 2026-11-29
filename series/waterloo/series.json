@@ -238,6 +238,51 @@
    [
     "w_pieneman_wiki"
    ]
+  ],
+  "7": [
+   [
+    "w_andrieux",
+    "w_mont_st_jean"
+   ],
+   [
+    "map:w6_prussians"
+   ],
+   [
+    "w_plancenoit_elsholtz",
+    "w_guard_grenadier"
+   ],
+   [
+    "w_plancenoit_northen"
+   ],
+   [
+    "w_lhs_defence"
+   ],
+   [
+    "w_jazet"
+   ],
+   [
+    "w_lhs_storm"
+   ],
+   [
+    "w_motte_squares",
+    "w_squares_phil"
+   ],
+   [
+    "w_well_goya"
+   ],
+   [
+    "w_ney"
+   ],
+   [
+    "w_well_hillingford"
+   ],
+   [
+    "w_david_nap",
+    "w_grenadier"
+   ],
+   [
+    "w_steuben_waterloo"
+   ]
   ]
  },
  "pools": {
