@@ -283,6 +283,59 @@
    [
     "w_steuben_waterloo"
    ]
+  ],
+  "8": [
+   [
+    "w_guard_crofts",
+    "w_guard_grenadier"
+   ],
+   [
+    "map:w7_guard"
+   ],
+   [
+    "w_crofts_march"
+   ],
+   [
+    "w_dighton_advance",
+    "w_ney_charge"
+   ],
+   [
+    "w_orange_wounded",
+    "w_orange_wound"
+   ],
+   [
+    "w_chasse"
+   ],
+   [
+    "w_dighton_field",
+    "w_pieneman_wiki"
+   ],
+   [
+    "w_sadler"
+   ],
+   [
+    "w_checa",
+    "w_hussars"
+   ],
+   [
+    "w_cambronne_square"
+   ],
+   [
+    "w_flight_print"
+   ],
+   [
+    "w_zieten",
+    "w_blucher_rochling"
+   ],
+   [
+    "w_last_square_hill"
+   ],
+   [
+    "w_nap_leaving"
+   ],
+   [
+    "w_mont_st_jean"
+   ]
   ]
  },
  "pools": {
