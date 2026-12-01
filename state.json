@@ -1,6 +1,6 @@
 {
   "current_series": "waterloo",
-  "next_part": 9,
+  "next_part": 10,
   "posted": [
     {
       "date": "2026-11-14",
@@ -153,6 +153,15 @@
       "buffer_posts": {
         "youtube": "6b0d54fea6cb48d0c9364360",
         "tiktok": "6b0d54ff85ba94fcf6a4b6a2"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "series": "waterloo",
+      "part": 9,
+      "buffer_posts": {
+        "youtube": "6b0ea6bbce33e0c8b19e8ddd",
+        "tiktok": "6b0ea6bce243e5b62b6a34b0"
       }
     }
   ],
