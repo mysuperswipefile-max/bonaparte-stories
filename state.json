@@ -1,6 +1,6 @@
 {
-  "current_series": "waterloo",
-  "next_part": 10,
+  "current_series": "brienne",
+  "next_part": 2,
   "posted": [
     {
       "date": "2026-11-14",
@@ -163,10 +163,18 @@
         "youtube": "6b0ea6bbce33e0c8b19e8ddd",
         "tiktok": "6b0ea6bce243e5b62b6a34b0"
       }
+    },
+    {
+      "date": "2026-12-02",
+      "series": "brienne",
+      "part": 1,
+      "buffer_posts": {
+        "youtube": "6b100c6b2aec3e7dab9a8840",
+        "tiktok": "6b100c6bc8fd4a300f3a7a01"
+      }
     }
   ],
   "upcoming_series": [
-    "Brienne, 1779-1784 - the mocked Corsican boy who became Napoleon",
     "Austerlitz, December 1805 - the masterpiece",
     "Russia, 1812 - the retreat",
     "1 against 6 - how Napoleon fought every coalition in Europe",
