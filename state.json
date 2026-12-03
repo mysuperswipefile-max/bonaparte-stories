@@ -1,6 +1,6 @@
 {
   "current_series": "brienne",
-  "next_part": 2,
+  "next_part": 3,
   "posted": [
     {
       "date": "2026-11-14",
@@ -171,6 +171,15 @@
       "buffer_posts": {
         "youtube": "6b100c6b2aec3e7dab9a8840",
         "tiktok": "6b100c6bc8fd4a300f3a7a01"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "series": "brienne",
+      "part": 2,
+      "buffer_posts": {
+        "youtube": "6b1149970a5253c3b979d1b2",
+        "tiktok": "6b114997fb2975e9ec385d0c"
       }
     }
   ],
