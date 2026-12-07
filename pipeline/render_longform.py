@@ -51,10 +51,10 @@ def main(series):
         tm = json.load(open("timing.json")); sents = tm["sents"]; total = sents[-1][1]
         run([sys.executable, os.path.join(ROOT, "pipeline/music.py"), str(total + 0.8), str(1000 + ci * 17 + len(series))])
         # image order: this part's own pool first, then the rest of the series
-        own = cfg.get("pools", {}).get(str(key), []) if key != "intro" else ["aic_1", "map:m3_italy", "map:m4_nov", "arcole_r", "wounded"]
+        own = cfg.get("pools", {}).get(str(key), []) if key != "intro" else meta.get("intro_images", [meta["thumbnail"]["image"]])
         if key != "intro" and str(key) in cfg.get("plans", {}):
             own = [x.split(":")[0] if not x.startswith("map:") else ":".join(x.split(":")[:2]) for s in cfg["plans"][str(key)] for x in s]
-        order = [x for x in own if x in allpool or x.startswith("map:")] + [x for x in allpool if x not in own]
+        order = [x for x in own if x in allpool or x.startswith("map:") or key == "intro"] + [x for x in allpool if x not in own]
         order = [x for x in order if os.path.exists(img_path(x))]
         plan = []; k = 0
         for (a, b, _) in sents:
