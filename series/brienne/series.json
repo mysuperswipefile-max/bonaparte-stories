@@ -217,6 +217,58 @@
       [
         "b_bonaparte_detaille"
       ]
+    ],
+    "6": [
+      [
+        "b_battle_brienne_fort"
+      ],
+      [
+        "b_brienne_cadets_1900",
+        "b_napoleon_legrand"
+      ],
+      [
+        "map:b4_1814"
+      ],
+      [
+        "w_blucher_dawe",
+        "b_rothiere_wigand"
+      ],
+      [
+        "w_nap_brood"
+      ],
+      [
+        "b_meissonier_1814"
+      ],
+      [
+        "b_allouard_cossacks_ride",
+        "b_map_petre_28jan"
+      ],
+      [
+        "b_brienne_trudaine"
+      ],
+      [
+        "b_allouard_napoleon_ride",
+        "b_vernet_enfance"
+      ],
+      [
+        "b_brienne_schnizer"
+      ],
+      [
+        "b_allouard_blucher"
+      ],
+      [
+        "b_allouard_halt"
+      ],
+      [
+        "b_brienne_estampe",
+        "b_brienne_madou"
+      ],
+      [
+        "b_blucher_senus"
+      ],
+      [
+        "b_montmirail_chelminski"
+      ]
     ]
   },
   "pools": {
