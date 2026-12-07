@@ -1,0 +1,8 @@
+{
+ "title": "Who Really Lost Waterloo? The Last 4 Days of Napoleon's Empire",
+ "intro_badge": "1815",
+ "intro_title": "THE BATTLE OF WATERLOO",
+ "chapter_titles": ["The return from Elba", "Ligny: the last victory", "Grouchy and the storm", "Breakfast and Hougoumont", "D'Erlon's attack", "Ney's cavalry", "The farm and the village", "The Guard climbs the hill", "Who lost Waterloo?"],
+ "outro": "Subscribe, because the next battle is Austerlitz. Ten years before Waterloo, the day Napoleon got everything right.",
+ "thumbnail": {"image": "w_nap_brood", "focus_x": 0.5, "text": ["WHO REALLY", "LOST IT?"], "accent": "#FF3B5C"}
+}
