@@ -1,6 +1,6 @@
 {
   "current_series": "austerlitz",
-  "next_part": 2,
+  "next_part": 3,
   "posted": [
     {
       "date": "2026-11-14",
@@ -234,6 +234,15 @@
       "buffer_posts": {
         "youtube": "6b1943f2feb2b80ed48af12f",
         "tiktok": "6b1943f3694bad4bcb2881cb"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "series": "austerlitz",
+      "part": 2,
+      "buffer_posts": {
+        "youtube": "6b1a864db6e3612f6d1b3c40",
+        "tiktok": "6b1a865030ad9d1a7dd78710"
       }
     }
   ],
