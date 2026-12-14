@@ -1,0 +1,38 @@
+{
+ "title": "They Mocked This Boy. 30 Years Later He Came Back With an Army",
+ "intro_badge": "1779",
+ "intro_title": "THE BOY THEY MOCKED",
+ "chapter_titles": [
+  "Corsica, the conquered island",
+  "Straw in the nose",
+  "The fortress in the garden",
+  "On his knees, then the snow forts",
+  "An excellent sailor",
+  "Back to Brienne, 1814",
+  "The Cossack lance"
+ ],
+ "outro": "Subscribe, because the next story is Russia, 1812. The greatest army Europe had ever seen marched east. Very few came back.",
+ "thumbnail": {
+  "image": "b_lt_bonaparte_greuze",
+  "focus_x": 0.4,
+  "focus_y": 0.2,
+  "text": [
+   "THEY MOCKED",
+   "NAPOLEON"
+  ],
+  "accent": "#FFC300"
+ },
+ "description": "Napoleon was nine when he arrived, alone and poor, at the royal military school of Brienne, where the sons of French nobles mocked his accent and his conquered island. This is the full story of those five years: the garden fortress, the punishments, the famous snowball battles, the Paris Military School, and the night in 1814 when Napoleon came back to Brienne as Emperor and nearly died there, told chapter by chapter.",
+ "intro_images": [
+  "b_brienne_cadets_1900",
+  "b_battle_brienne_fort",
+  "b_tassaert_premiers_jeux",
+  "b_job_brienne_study",
+  "b_garden_1895",
+  "b_snowball_1895",
+  "b_vernet_enfance",
+  "b_brienne_cossacks_lohse",
+  "b_allouard_cossack",
+  "b_lt_bonaparte_greuze"
+ ]
+}
